@@ -4,7 +4,7 @@ Welcome to the zhouxiongbing20192123039 wiki!
 
 创建库,地址由姓名学号构成
 
-![](https://github.com/just-shuai/zhouxiongbing20192123039/blob/main/1.jpg?raw=true);
+![](https://github.com/just-shuai/zhouxiongbing20192123039/blob/main/1.jpg?raw=true)
 
 ![](https://github.com/just-shuai/zhouxiongbing20192123039/blob/main/2.jpg?raw=true)
 
